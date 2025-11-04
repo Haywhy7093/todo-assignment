@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "TodoConvex",
+    "slug": "todo-expo-convex",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "version": "1.0.0",
+    "sdkVersion": "48.0.0"
+  }
+}
